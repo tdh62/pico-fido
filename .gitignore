@@ -1,0 +1,30 @@
+# General
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.log
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.env
+
+# CMake / build
+build/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+*.o
+*.a
+*.so
+*.elf
+*.uf2
+
+# Go
+bin/
+coverage.out
+
+# Tools outputs
+tools/commission-web/out/
